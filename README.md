@@ -44,6 +44,7 @@ L'objectif était d'intégrer une maquette Figma en HTML et SASS, en mettant l'a
 
 Le projet utilise une architecture modulaire (inspirée du pattern 7-1) pour organiser le code :
 
+```text
 sass/
 ├── abstracts/ # Variables, mixins
 ├── base/ # Reset, typographie,
@@ -51,6 +52,7 @@ sass/
 ├── layout/ # footer, header, loader
 ├── pages/ # Styles spécifiques aux pages
 └── theme/ # Mode sombre (prefers-color-scheme)
+```
 
 ---
 
